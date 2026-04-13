@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://the-clean-canvas.vercel.app/sitemap.xml
